@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project DeepSync: Yugen for Android, ShinYomi for desktop</title>
+<meta name="description" content="Project DeepSync makes two free, open-source apps for reading manga and novels and watching anime: Yugen on Android and ShinYomi on desktop, kept in sync through your own cloud account.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F1224'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%239AA8FF'%3E幽%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#">Project DeepSync</a>
+    <nav aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="#screens">Screenshots</a>
+      <a href="plugins.html">Plugins</a>
+      <a href="#join">Community</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Read, watch and keep your place everywhere.</h1>
+      <p>Two free, open-source apps for reading manga, webtoons and novels and watching anime, from any source you add. Yugen runs on Android. ShinYomi runs on your desktop or your home server. Sign in to the same cloud account on both and your library follows you.</p>
+      <div class="row">
+        <a class="btn fill" style="--accent:var(--yugen)" href="#yugen">Yugen for Android</a>
+        <a class="btn fill" style="--accent:var(--shin)" href="#shinyomi">ShinYomi for desktop</a>
+      </div>
+    </div>
+    <div class="names" aria-hidden="true"><span class="y">幽玄</span><span class="s">新読</span></div>
+  </section>
+</div>
+
+<section class="apps" id="apps">
+  <article class="app yugen" id="yugen">
+    <h2>Yugen</h2>
+    <p class="plat">Android</p>
+    <p>Your anime, manga and novels in one app on your phone, with sources you add yourself.</p>
+    <ul>
+      <li>Anime, manga and light novels in one library</li>
+      <li>Sources come from extensions you install</li>
+      <li>AniList tracking</li>
+      <li>Cloud sync with your desktop</li>
+    </ul>
+    <div class="row">
+      <a class="btn fill" id="dl-yugen" href="https://github.com/Arthurpendragon9876/Yugen/releases/latest">Download APK</a>
+      <a class="btn line" href="https://github.com/Arthurpendragon9876/Yugen">Source code</a>
+    </div>
+    <p class="how" id="how-yugen">Open the downloaded file on your phone to install. If Android asks, allow installs from your browser.</p>
+  </article>
+
+  <article class="app shin" id="shinyomi">
+    <h2>ShinYomi</h2>
+    <p class="plat">Desktop</p>
+    <span class="status">Beta, Linux only for now</span>
+    <p>The merge of Shinkai and Yomi. ShinYomi is a server: run it on your computer or a home server and open it from any device on your network.</p>
+    <ul>
+      <li>Two built-in looks, Shinkai and Yomi, plus community theme packs</li>
+      <li>Use it from your phone or another computer over your network</li>
+      <li>Aniyomi, Mihon, Mangayomi and LNReader extensions</li>
+      <li>AniList, MyAnimeList and MangaBaka tracking</li>
+    </ul>
+    <div class="row">
+      <a class="btn fill" id="dl-shin" href="https://github.com/Arthurpendragon9876/Shinyomi/releases/latest">Download</a>
+      <a class="btn line" href="https://github.com/Arthurpendragon9876/Shinyomi">Source code</a>
+    </div>
+    <p class="how" id="how-shin">Run the installer you download and ShinYomi is added to your apps. Installers for Windows, macOS and Linux are being built, Linux first. Other formats are on the <a href="https://github.com/Arthurpendragon9876/Shinyomi/releases">releases page</a>.</p>
+  </article>
+</section>
+
+<div class="wrap">
+  <section class="shots" id="screens">
+    <h2>Yugen on your phone</h2>
+    <p class="lede">Manga and webtoons, novels and anime in one app. Switch between them from the top bar.</p>
+    <div class="phones" tabindex="0" aria-label="Yugen screenshots, scroll sideways">
+      <figure><img src="img/yugen-manga.jpg" width="480" height="1019" loading="lazy" alt="Yugen's manga home screen with a trending banner and a synced library row"><figcaption>Manga and webtoons</figcaption></figure>
+      <figure><img src="img/yugen-streaming.jpg" width="480" height="1019" loading="lazy" alt="Yugen's anime home screen with a trending banner and episodes to continue"><figcaption>Anime</figcaption></figure>
+      <figure><img src="img/yugen-novel.jpg" width="480" height="1019" loading="lazy" alt="Yugen's novel home screen with a trending light novel banner"><figcaption>Novels</figcaption></figure>
+      <figure><img src="img/yugen-details.jpg" width="480" height="1019" loading="lazy" alt="A title page in Yugen with progress, description and a Continue button"><figcaption>Title pages</figcaption></figure>
+      <figure><img src="img/yugen-player.jpg" width="480" height="1019" loading="lazy" alt="Yugen's built-in video player with speed, subtitle and audio controls"><figcaption>Built-in player</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="shots" id="looks">
+    <h2>ShinYomi, in two looks</h2>
+    <p class="lede">Pick the Yomi look or the Shinkai look in Settings. It is the same app and the same colour palettes, with different shapes, splash screen and name.</p>
+    <div class="tabs" role="group" aria-label="Choose a look">
+      <button type="button" aria-pressed="true" data-src="img/yomi-home.jpg" data-alt="ShinYomi in the Yomi look: a labelled sidebar and a trending banner">Yomi</button>
+      <button type="button" aria-pressed="false" data-src="img/shinkai-home.jpg" data-alt="ShinYomi in the Shinkai look: a slim icon rail and a trending banner">Shinkai</button>
+    </div>
+    <img id="look" class="win" src="img/yomi-home.jpg" width="1280" height="720" alt="ShinYomi in the Yomi look: a labelled sidebar and a trending banner">
+    <div class="strip">
+      <figure><img class="win" src="img/shinkai-manga.jpg" width="1280" height="720" loading="lazy" alt="The manga home page in ShinYomi"><figcaption>Manga and webtoons</figcaption></figure>
+      <figure><img class="win" src="img/shinkai-novel.jpg" width="1280" height="720" loading="lazy" alt="The novel home page in ShinYomi"><figcaption>Novels</figcaption></figure>
+      <figure><img class="win" src="img/shinkai-details.jpg" width="1280" height="720" loading="lazy" alt="A title page in ShinYomi with description, tags and characters"><figcaption>Title pages</figcaption></figure>
+      <figure><img class="win" src="img/shinkai-player.jpg" width="1280" height="720" loading="lazy" alt="ShinYomi's built-in player with the episode list beside it"><figcaption>Built-in player</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="server" id="server">
+    <div>
+      <h2>ShinYomi is a server</h2>
+      <p>It isn't tied to one computer. Run it on your PC, a NAS or a home server, then open it from your phone, tablet or another computer in a browser, with the full readers and player.</p>
+      <ul>
+        <li>Share it on your local network, protected by a password</li>
+        <li>Or connect the app to a server you run somewhere else</li>
+        <li>Your library and history live on the server</li>
+      </ul>
+      <p class="note">ShinYomi uses plain HTTP. Keep it on a network you trust, or put an HTTPS reverse proxy in front of it before exposing it to the internet.</p>
+    </div>
+    <img class="win" src="img/shinkai-server.jpg" width="1280" height="720" loading="lazy" alt="ShinYomi's Server settings: allow other devices, password, port and install as app">
+  </section>
+
+  <section class="band">
+    <div>
+      <h2>Community plugins</h2>
+      <p>Themes, icons, fonts and startup screens made by other users. Make your own and submit it. Every plugin is reviewed before it is listed.</p>
+    </div>
+    <a class="btn fill" href="plugins.html">Browse plugins</a>
+  </section>
+
+  <section class="sync" id="sync">
+    <div>
+      <h2>One library, two apps</h2>
+      <p>Pick GitHub, Dropbox or OneDrive in both apps and sign in to the same account. Favourites, categories, history and AniList links travel in both directions.</p>
+      <p>Your data stays in your own account. Nothing goes through a server of ours.</p>
+    </div>
+    <svg viewBox="0 0 440 220" role="img" aria-label="A phone running Yugen and a computer running ShinYomi, both connected to a cloud account">
+      <rect x="20" y="60" width="70" height="120" rx="14" fill="none" stroke="#9AA8FF" stroke-width="4"/>
+      <circle cx="55" cy="164" r="5" fill="#9AA8FF"/>
+      <text x="55" y="205" text-anchor="middle" fill="#9AA8FF" font-size="16" font-family="sans-serif">Yugen</text>
+      <path d="M170 120a28 28 0 0 1 14-46 36 36 0 0 1 68-4 30 30 0 0 1 8 56z" fill="none" stroke="#E9EBF7" stroke-width="4" stroke-linejoin="round"/>
+      <text x="215" y="150" text-anchor="middle" fill="#E9EBF7" font-size="16" font-family="sans-serif">Your cloud</text>
+      <rect x="330" y="70" width="90" height="62" rx="8" fill="none" stroke="#6FE0C5" stroke-width="4"/>
+      <path d="M350 152h50M375 132v20" stroke="#6FE0C5" stroke-width="4" stroke-linecap="round"/>
+      <text x="375" y="190" text-anchor="middle" fill="#6FE0C5" font-size="16" font-family="sans-serif">ShinYomi</text>
+      <path d="M98 120h62M280 100h42" stroke="#A3A8C4" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/>
+    </svg>
+  </section>
+
+  <section class="join" id="join">
+    <div>
+      <h2>Join the project</h2>
+      <p>Ask questions, report bugs, share themes and follow what's next on Discord, or read and improve the code on GitHub.</p>
+    </div>
+    <div class="row">
+      <a class="btn line" href="https://discord.gg/ydkG7qAG3B">Discord</a>
+      <a class="btn line" href="https://github.com/Arthurpendragon9876">GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Yugen and ShinYomi are free software under the GPLv3 licence.</p>
+    <p>The developers have no affiliation with any content provider. The apps include no content: everything comes from sources that users add themselves.</p>
+  </footer>
+</div>
+<script>
+(function(){var img=document.getElementById("look");var bs=document.querySelectorAll(".tabs button");
+bs.forEach(function(b){b.addEventListener("click",function(){img.src=b.dataset.src;img.alt=b.dataset.alt;
+bs.forEach(function(o){var on=o===b;o.setAttribute("aria-pressed",on)})})})})();
+</script>
+<script>
+(function(){var el=document.querySelector(".phones");if(!el)return;var down=false,x0=0,s0=0;
+el.addEventListener("dragstart",function(e){e.preventDefault()});
+el.addEventListener("pointerdown",function(e){if(e.pointerType!=="mouse"||e.button!==0)return;down=true;x0=e.clientX;s0=el.scrollLeft;el.classList.add("drag")});
+window.addEventListener("pointermove",function(e){if(down)el.scrollLeft=s0-(e.clientX-x0)});
+window.addEventListener("pointerup",function(){if(!down)return;down=false;el.classList.remove("drag")});
+})();
+</script>
+<script>
+(function(){
+  function pick(repo,test,btn,plat){
+    var key="rel:"+repo,c=null;
+    try{c=JSON.parse(sessionStorage.getItem(key)||"null")}catch(e){}
+    function apply(r){
+      if(!r||!r.assets)return;
+      var as=r.assets.filter(function(a){return test.test(a.name)});
+      if(!as.length)return;
+      var best=as.find(function(a){return /universal/i.test(a.name)})||as[0];
+      if(!/^https:\/\/github\.com\//.test(best.browser_download_url))return;
+      btn.href=best.browser_download_url;
+      btn.setAttribute("download","");if(plat){btn.firstChild.nodeValue="Download for "+plat;}
+      if(r.tag_name){var n=document.createElement("span");n.className="ver";n.textContent=" "+r.tag_name;btn.appendChild(n);}
+    }
+    if(c&&Date.now()-c.t<3600000){apply(c.r);return;}
+    fetch("https://api.github.com/repos/"+repo+"/releases?per_page=5",{headers:{Accept:"application/vnd.github+json"}})
+      .then(function(r){return r.ok?r.json():[]})
+      .then(function(list){
+        var r=list.filter(function(x){return !x.draft&&x.assets&&x.assets.some(function(a){return test.test(a.name)})})[0];
+        if(r){try{sessionStorage.setItem(key,JSON.stringify({t:Date.now(),r:{tag_name:r.tag_name,assets:r.assets.map(function(a){return{name:a.name,browser_download_url:a.browser_download_url}})}}))}catch(e){}}
+        apply(r);
+      }).catch(function(){});
+  }
+  pick("Arthurpendragon9876/Yugen",/\.apk$/i,document.getElementById("dl-yugen"));
+  var ua=navigator.userAgent,os=/Windows/i.test(ua)?"win":/Mac/i.test(ua)&&!/iPhone|iPad/i.test(ua)?"mac":/Linux/i.test(ua)&&!/Android/i.test(ua)?"linux":"";
+  var kinds={win:[/\.(exe|msi)$/i,"Windows"],mac:[/\.dmg$/i,"macOS"],linux:[/\.(appimage|deb|rpm)$|\.pkg\.tar\.zst$/i,"Linux"]};
+  if(os)pick("Arthurpendragon9876/Shinyomi",kinds[os][0],document.getElementById("dl-shin"),kinds[os][1]);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sakura",
+    "name": "Sakura",
+    "type": "Theme pack",
+    "version": "0.1.0",
+    "author": "ShinYomi",
+    "license": "GPL-3.0-only",
+    "description": "Example pack: big rounded corners, titles under the covers and a simple startup screen.",
+    "url": "https://github.com/Arthurpendragon9876/Shinyomi/raw/main/examples/sakura.zip"
+  }
+]
