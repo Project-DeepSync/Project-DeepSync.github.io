@@ -16,6 +16,12 @@ jobs:
         with:
           ref: main
 
+      - name: Package ShinYomi installer source
+        run: |
+          git clone --depth 1 --branch main https://github.com/Project-DeepSync/Shinyomi.git "$RUNNER_TEMP/shinyomi-source"
+          mkdir -p downloads
+          (cd "$RUNNER_TEMP/shinyomi-source" && zip -qr "$GITHUB_WORKSPACE/downloads/shinyomi-installer-source.zip" installer)
+
       - name: Run deploy script
         run: ./deploy.sh
         env:

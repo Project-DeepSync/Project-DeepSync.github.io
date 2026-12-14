@@ -120,4 +120,8 @@ figcaption{color:var(--mute);font-size:.9rem;margin-top:.5rem}
 
 .how{margin:1rem 0 0;font-size:.92rem;color:var(--mute);max-width:30rem}
 .how code{color:var(--paper)}
+.installer-source{margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.14)}
+.installer-source h3{font:700 1.15rem var(--serif);margin:0 0 .5rem;color:var(--shin)}
+.installer-source p{font-size:.92rem;color:var(--mute)}
+.installer-source code{color:var(--paper)}
 .btn .ver{opacity:.7;font-weight:400}
