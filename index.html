@@ -69,13 +69,14 @@
       <a class="btn fill" id="dl-shin" href="https://github.com/Arthurpendragon9876/Shinyomi/releases/latest">Download</a>
       <a class="btn line" href="https://github.com/Arthurpendragon9876/Shinyomi">Source code</a>
     </div>
-    <p class="how" id="how-shin">The Linux installer ZIP is below; installers for Windows and macOS are in progress. Other formats are on the <a href="https://github.com/Arthurpendragon9876/Shinyomi/releases">releases page</a>.</p>
+    <p class="how" id="how-shin">The Linux AppImage installer is below; installers for Windows and macOS are in progress. Other formats are on the <a href="https://github.com/Arthurpendragon9876/Shinyomi/releases">releases page</a>.</p>
     <div class="installer-download">
       <h3>Linux installer (x86_64 AppImage)</h3>
-      <p>Extract the ZIP and run the AppImage from its directory:</p>
-      <pre><code>./shinyomi-setup-linux-x64.AppImage</code></pre>
-      <p>This build uses Ubuntu 22.04; older glibc systems may be incompatible.</p>
-      <a class="btn line" href="https://github.com/Project-DeepSync/Shinyomi/releases/download/v0.0.2/installer.zip">Download Linux installer ZIP</a>
+      <p>Download the AppImage, then make it executable and run it:</p>
+      <pre><code>chmod +x shinyomi-setup-linux-x64.AppImage
+./shinyomi-setup-linux-x64.AppImage</code></pre>
+      <p>The AppImage uses your system's Python 3 and GTK 3 runtime. Install your distribution's Python GObject bindings and GTK 3 introspection package if needed (Ubuntu/Debian: <code>python3-gi</code> and <code>gir1.2-gtk-3.0</code>).</p>
+      <a class="btn line" href="https://github.com/Project-DeepSync/Shinyomi/releases/download/v0.0.3/shinyomi-setup-linux-x64.AppImage">Download Linux installer AppImage</a>
     </div>
   </article>
 </section>
