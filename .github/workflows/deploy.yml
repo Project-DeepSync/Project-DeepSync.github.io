@@ -23,7 +23,10 @@ jobs:
           (cd "$RUNNER_TEMP/shinyomi-source" && zip -qr "$GITHUB_WORKSPACE/downloads/shinyomi-installer-source.zip" installer)
 
       - name: Run deploy script
-        run: ./deploy.sh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ./deploy.sh
         env:
           GH_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
