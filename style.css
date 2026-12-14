@@ -35,8 +35,8 @@ nav a:hover{color:var(--paper)}
 .row{display:flex;flex-wrap:wrap;gap:.75rem}
 
 /* the two apps */
-.apps{display:grid;grid-template-columns:1fr 1fr}
-.app{padding:3.5rem clamp(1.5rem,4vw,3.5rem);position:relative;--accent:var(--c)}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.app{padding:3.5rem clamp(1.5rem,4vw,3.5rem);position:relative;min-width:0;--accent:var(--c)}
 .app.yugen{background:var(--yugen-bg);--c:var(--yugen)}
 .app.shin{background:var(--shin-bg);--c:var(--shin)}
 .app h2{font:900 clamp(2.2rem,4.5vw,3.4rem)/1.1 var(--serif);margin:0;color:var(--c)}
@@ -65,7 +65,7 @@ footer p{margin:.4rem 0;max-width:46rem}
 @media (max-width:52rem){
   .hero,.sync{grid-template-columns:1fr}
   .names{height:15rem;justify-content:flex-start}
-  .apps{grid-template-columns:1fr}
+  .apps{grid-template-columns:minmax(0,1fr)}
   nav a{margin-left:1rem}
 }
 @media (prefers-reduced-motion:reduce){.names span{animation:none}html{scroll-behavior:auto}}
@@ -120,9 +120,9 @@ figcaption{color:var(--mute);font-size:.9rem;margin-top:.5rem}
 
 .how{margin:1rem 0 0;font-size:.92rem;color:var(--mute);max-width:30rem}
 .how code{color:var(--paper)}
-.installer-source{margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.14)}
-.installer-source h3{font:700 1.15rem var(--serif);margin:0 0 .5rem;color:var(--shin)}
-.installer-source p{font-size:.92rem;color:var(--mute)}
-.installer-source code{color:var(--paper)}
-.installer-source pre{overflow-x:auto;padding:.8rem 1rem;border-radius:.5rem;background:rgba(0,0,0,.24);font-size:.85rem;line-height:1.6}
+.installer-download{min-width:0;margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.14)}
+.installer-download h3{font:700 1.15rem var(--serif);margin:0 0 .5rem;color:var(--shin)}
+.installer-download p{font-size:.92rem;color:var(--mute)}
+.installer-download code{color:var(--paper);overflow-wrap:anywhere}
+.installer-download .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
 .btn .ver{opacity:.7;font-weight:400}
