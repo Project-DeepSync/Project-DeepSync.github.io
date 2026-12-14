@@ -72,7 +72,10 @@
     <p class="how" id="how-shin">Run the installer you download and ShinYomi is added to your apps. Installers for Windows, macOS and Linux are being built, Linux first. Other formats are on the <a href="https://github.com/Arthurpendragon9876/Shinyomi/releases">releases page</a>.</p>
     <div class="installer-source">
       <h3>Installer source folder</h3>
-      <p>Download the <code>installer/</code> folder as a ZIP from ShinYomi's main branch. This contains source files, not a ready-to-run installer; for released builds, use the <a href="https://github.com/Arthurpendragon9876/Shinyomi/releases">releases page</a>.</p>
+      <p>Build and run the Linux setup app from this source. Extract the ZIP so the <code>installer/</code> folder is in your current directory, then run these commands with Rust/Cargo and the Tauri Linux build prerequisites installed:</p>
+      <pre><code>cargo build --manifest-path installer/Cargo.toml --release
+./installer/target/release/shinyomi-setup</code></pre>
+      <p>When launched, the setup app downloads and installs ShinYomi. This ZIP is source code, not a prebuilt executable; for prebuilt releases, see the <a href="https://github.com/Arthurpendragon9876/Shinyomi/releases">releases page</a>.</p>
       <a class="btn line" href="downloads/shinyomi-installer-source.zip" download>Download installer source ZIP</a>
     </div>
   </article>

@@ -124,4 +124,5 @@ figcaption{color:var(--mute);font-size:.9rem;margin-top:.5rem}
 .installer-source h3{font:700 1.15rem var(--serif);margin:0 0 .5rem;color:var(--shin)}
 .installer-source p{font-size:.92rem;color:var(--mute)}
 .installer-source code{color:var(--paper)}
+.installer-source pre{overflow-x:auto;padding:.8rem 1rem;border-radius:.5rem;background:rgba(0,0,0,.24);font-size:.85rem;line-height:1.6}
 .btn .ver{opacity:.7;font-weight:400}
