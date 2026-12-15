@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4acf273">
+<link rel="stylesheet" href="style.css?v=5b1d2e9">
 </head>
 <body>
 <div class="wrap">
@@ -57,7 +57,6 @@
   <article class="app shin" id="shinyomi">
     <h2>ShinYomi</h2>
     <p class="plat">Desktop</p>
-    <span class="status">Beta, Linux only for now</span>
     <p>The merge of Shinkai and Yomi. ShinYomi is a server: run it on your computer or a home server and open it from any device on your network.</p>
     <ul>
       <li>Two built-in looks, Shinkai and Yomi, plus community theme packs</li>
@@ -66,18 +65,11 @@
       <li>AniList, MyAnimeList and MangaBaka tracking</li>
     </ul>
     <div class="row">
-      <a class="btn fill" id="dl-shin" href="https://github.com/Arthurpendragon9876/Shinyomi/releases/latest">Download</a>
-      <a class="btn line" href="https://github.com/Arthurpendragon9876/Shinyomi">Source code</a>
+      <a class="btn fill" id="dl-shin" href="https://github.com/Project-DeepSync/Shinyomi/releases/latest">Download</a>
+      <a class="btn line" href="https://github.com/Project-DeepSync/Shinyomi">Source code</a>
     </div>
-    <p class="how" id="how-shin">The Linux AppImage installer is below; installers for Windows and macOS are in progress. Other formats are on the <a href="https://github.com/Arthurpendragon9876/Shinyomi/releases">releases page</a>.</p>
-    <div class="installer-download">
-      <h3>Linux installer (x86_64 AppImage)</h3>
-      <p>Download the AppImage, then make it executable and run it:</p>
-      <pre><code>chmod +x shinyomi-setup-linux-x64.AppImage
-./shinyomi-setup-linux-x64.AppImage</code></pre>
-      <p>The AppImage uses your system's Python 3 and GTK 3 runtime. Install your distribution's Python GObject bindings and GTK 3 introspection package if needed (Ubuntu/Debian: <code>python3-gi</code> and <code>gir1.2-gtk-3.0</code>).</p>
-      <a class="btn line" href="https://github.com/Project-DeepSync/Shinyomi/releases/download/v0.0.4/shinyomi-setup-linux-x64.AppImage">Download Linux installer AppImage</a>
-    </div>
+    <p class="how" id="how-shin">The button picks the installer for your system. Other downloads and checksums are on the <a href="https://github.com/Project-DeepSync/Shinyomi/releases">releases page</a>.</p>
+    <p class="how" id="more-shin" hidden></p>
   </article>
 </section>
 
@@ -189,10 +181,14 @@ window.addEventListener("pointerup",function(){if(!down)return;down=false;el.cla
       if(!r||!r.assets)return;
       var as=r.assets.filter(function(a){return test.test(a.name)});
       if(!as.length)return;
-      var best=as.find(function(a){return /universal/i.test(a.name)})||as[0];
+      as.sort(function(a,b){return (/universal/i.test(b.name)-/universal/i.test(a.name))||(/arm64|aarch64/i.test(b.name)-/arm64|aarch64/i.test(a.name))});
+      var best=as[0];
       if(!/^https:\/\/github\.com\//.test(best.browser_download_url))return;
       btn.href=best.browser_download_url;
       btn.setAttribute("download","");if(plat){btn.firstChild.nodeValue="Download for "+plat;}
+      var more=document.getElementById("more-"+btn.id.slice(3));
+      if(more&&as.length>1){more.hidden=false;more.textContent="Also for this system: ";
+        as.slice(1).forEach(function(a,i){if(!/^https:\/\/github\.com\//.test(a.browser_download_url))return;var l=document.createElement("a");l.href=a.browser_download_url;l.textContent=a.name;if(i)more.appendChild(document.createTextNode(", "));more.appendChild(l);});}
       if(r.tag_name){var n=document.createElement("span");n.className="ver";n.textContent=" "+r.tag_name;btn.appendChild(n);}
     }
     if(c&&Date.now()-c.t<3600000){apply(c.r);return;}
@@ -207,7 +203,7 @@ window.addEventListener("pointerup",function(){if(!down)return;down=false;el.cla
   pick("Arthurpendragon9876/Yugen",/\.apk$/i,document.getElementById("dl-yugen"));
   var ua=navigator.userAgent,os=/Windows/i.test(ua)?"win":/Mac/i.test(ua)&&!/iPhone|iPad/i.test(ua)?"mac":/Linux/i.test(ua)&&!/Android/i.test(ua)?"linux":"";
   var kinds={win:[/\.(exe|msi)$/i,"Windows"],mac:[/\.dmg$/i,"macOS"],linux:[/\.(appimage|deb|rpm)$|\.pkg\.tar\.zst$/i,"Linux"]};
-  if(os)pick("Arthurpendragon9876/Shinyomi",kinds[os][0],document.getElementById("dl-shin"),kinds[os][1]);
+  if(os)pick("Project-DeepSync/Shinyomi",kinds[os][0],document.getElementById("dl-shin"),kinds[os][1]);
 })();
 </script>
 </body>

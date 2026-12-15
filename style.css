@@ -46,7 +46,6 @@ nav a:hover{color:var(--paper)}
 .app li{padding:.55rem 0 .55rem 1.5rem;border-top:1px solid rgba(255,255,255,.14);position:relative}
 .app li::before{content:"";position:absolute;left:0;top:1.15rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--c)}
 .app li:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
-.status{display:inline-block;margin-bottom:1.5rem;padding:.2rem .8rem;border-radius:999px;border:1px solid var(--c);color:var(--c);font-size:.9rem}
 
 /* sync */
 .sync{padding:5rem 0;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
@@ -120,11 +119,6 @@ figcaption{color:var(--mute);font-size:.9rem;margin-top:.5rem}
 
 .how{margin:1rem 0 0;font-size:.92rem;color:var(--mute);max-width:30rem}
 .how code{color:var(--paper)}
-.installer-download{min-width:0;margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.14)}
-.installer-download h3{font:700 1.15rem var(--serif);margin:0 0 .5rem;color:var(--shin)}
-.installer-download p{font-size:.92rem;color:var(--mute)}
-.installer-download code{color:var(--paper);overflow-wrap:anywhere}
-.installer-download pre{max-width:100%;overflow-x:auto;margin:0 0 1.25rem;padding:.8rem 1rem;border-radius:.5rem;background:rgba(0,0,0,.24);font-size:.85rem;line-height:1.6}
-.installer-download pre code{white-space:pre;overflow-wrap:normal}
-.installer-download .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.how a{color:var(--paper)}
+.how[hidden]{display:none}
 .btn .ver{opacity:.7;font-weight:400}
