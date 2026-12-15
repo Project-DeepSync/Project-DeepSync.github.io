@@ -1,0 +1,79 @@
+name: Apply site patch
+
+# Update the website by uploading a zip.
+#   1. Add file > Upload files: drop a .zip into the patches/ folder and commit.
+#   2. This workflow unpacks it over the site, deletes the zip and commits the result.
+# Files in the zip go to the same path in the repo (a single wrapping folder is ignored).
+# A folder called github-workflows/ inside the zip goes to .github/workflows/.
+#
+# Optional: add a secret named WORKFLOW_PAT (personal access token with Contents and
+# Workflows write access). It is only needed when a patch changes files under
+# .github/workflows, because the built-in token is not allowed to do that.
+on:
+  push:
+    paths:
+      - 'patches/*.zip'
+  workflow_dispatch:
+    inputs:
+      zip:
+        description: Path of the zip in the repo (empty = the newest one in patches/)
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: apply-site-patch
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.WORKFLOW_PAT || github.token }}
+      - name: Unpack the patch and commit it
+        env:
+          INPUT_ZIP: ${{ inputs.zip }}
+        run: |
+          set -euo pipefail
+          ZIP="${INPUT_ZIP#/}"
+          [ -n "$ZIP" ] || ZIP=$(ls -1t patches/*.zip 2>/dev/null | sed -n 1p || true)
+          if [ -z "$ZIP" ] || [ ! -f "$ZIP" ]; then
+            if [ "${GITHUB_EVENT_NAME}" = workflow_dispatch ]; then
+              echo "::error::No patch zip found. Upload one to patches/ or enter its path."; exit 1
+            fi
+            echo "No patch zip to apply."; exit 0
+          fi
+          echo "Applying $ZIP"
+          TMP=$(mktemp -d)
+          unzip -q "$ZIP" -d "$TMP"
+          ROOT="$TMP"
+          if [ "$(ls -A "$ROOT" | wc -l)" = 1 ]; then
+            ONLY=$(ls -A "$ROOT")
+            case "$ONLY" in
+              .github|github-workflows) ;;
+              *) [ -d "$ROOT/$ONLY" ] && ROOT="$ROOT/$ONLY" ;;
+            esac
+          fi
+          rm -rf "$ROOT/.git" "$ROOT/patches"
+          if [ -d "$ROOT/github-workflows" ]; then
+            mkdir -p .github/workflows
+            cp -a "$ROOT/github-workflows/." .github/workflows/
+            rm -rf "$ROOT/github-workflows"
+          fi
+          cp -a "$ROOT/." .
+          git rm -q -f "$ZIP"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Apply site patch $(basename "$ZIP")"
+          git push origin HEAD
+      - name: Ask GitHub Pages to rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null 2>&1 || echo "Pages rebuild request skipped (Pages builds on its own after a push)."
