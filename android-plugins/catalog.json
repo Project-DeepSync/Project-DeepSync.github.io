@@ -1,0 +1,136 @@
+[
+  {
+    "name": "Dropsausage",
+    "color": "#95bfff",
+    "description": "Library first · expanded search · solid floating dock",
+    "plugin": {
+      "version": 1,
+      "id": "community.dropsausage",
+      "name": "Dropsausage",
+      "shape": "ROUND",
+      "dock": "SOLID",
+      "grounded": false,
+      "radius": 22,
+      "scheme": "EXPRESSIVE",
+      "header": "SEARCH",
+      "navigation": [
+        "FAVORITES",
+        "FEED",
+        "HISTORY",
+        "EXPLORE"
+      ],
+      "icons": "MATERIAL",
+      "coverTitle": true,
+      "description": "Library first · expanded search · solid floating dock",
+      "navigationOption": {
+        "label": "DropHome",
+        "description": "Hide Home and put Favourites first",
+        "default": true
+      }
+    }
+  },
+  {
+    "name": "Lagoon",
+    "description": "Floating glass dock · Lexend · Lucide",
+    "color": "#67dbd2",
+    "plugin": {
+      "version": 1,
+      "id": "studio.lagoon",
+      "name": "Lagoon",
+      "radius": 18,
+      "tint": 0.23,
+      "dock": "GLASS",
+      "scheme": "MIKU",
+      "font": "LEXEND",
+      "icons": "LUCIDE",
+      "banner": "SPOTLIGHT",
+      "shelf": "TONAL",
+      "motion": "FADE",
+      "coverTitle": false
+    }
+  },
+  {
+    "name": "Ember",
+    "description": "Grounded dock · Inter · Tabler",
+    "color": "#ffb456",
+    "plugin": {
+      "version": 1,
+      "id": "studio.ember",
+      "name": "Ember",
+      "radius": 10,
+      "grounded": true,
+      "dock": "SOLID",
+      "scheme": "AMBER",
+      "font": "INTER",
+      "icons": "TABLER",
+      "editorialBanner": "BENTO",
+      "shelf": "HERO",
+      "motion": "ZOOM",
+      "geometry": "GETSU"
+    }
+  },
+  {
+    "name": "Pixel",
+    "description": "Four pixel art dock icons",
+    "color": "#adb8ff",
+    "plugin": {
+      "version": 1,
+      "type": "icons",
+      "glyphs": {
+        "HOME": [
+          "...##...",
+          "..####..",
+          ".##..##.",
+          "##....##",
+          ".#....#.",
+          ".#.##.#.",
+          ".#.##.#.",
+          ".##..##."
+        ],
+        "FAVORITES": [
+          ".##..##.",
+          "#..##..#",
+          "#......#",
+          "#......#",
+          ".#....#.",
+          "..#..#..",
+          "...##...",
+          "........"
+        ],
+        "EXPLORE": [
+          "..####..",
+          ".#....#.",
+          "#...##.#",
+          "#..##..#",
+          "#..##..#",
+          "#.##...#",
+          ".#....#.",
+          "..####.."
+        ],
+        "HISTORY": [
+          "..####..",
+          ".#....#.",
+          "#..#...#",
+          "#..#...#",
+          "#...#..#",
+          "#......#",
+          ".#....#.",
+          "..####.."
+        ]
+      }
+    }
+  },
+  {
+    "name": "Drift",
+    "description": "Soft fade with a slight tilt · 320 ms",
+    "color": "#eba4da",
+    "plugin": {
+      "version": 1,
+      "type": "motion",
+      "durationMs": 320,
+      "scale": 0.96,
+      "alpha": 0.28,
+      "rotation": -2
+    }
+  }
+]

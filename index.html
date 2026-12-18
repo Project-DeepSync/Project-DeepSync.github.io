@@ -18,7 +18,7 @@
     <nav aria-label="Main">
       <a href="#apps">Apps</a>
       <a href="#screens">Screenshots</a>
-      <a href="plugins.html">Plugins</a>
+      <a href="#plugins">Plugins</a>
       <a href="#join">Community</a>
     </nav>
   </header>
@@ -42,14 +42,14 @@
     <p class="plat">Android</p>
     <p>Your anime, manga and novels in one app on your phone, with sources you add yourself.</p>
     <ul>
-      <li>Anime, manga and light novels in one library</li>
+      <li>Two built-in interfaces, Yugen and Getsu</li>
       <li>Sources come from extensions you install</li>
       <li>AniList tracking</li>
       <li>Cloud sync with your desktop</li>
     </ul>
     <div class="row">
-      <a class="btn fill" id="dl-yugen" href="https://github.com/Arthurpendragon9876/Yugen/releases/latest">Download APK</a>
-      <a class="btn line" href="https://github.com/Arthurpendragon9876/Yugen">Source code</a>
+      <a class="btn fill" id="dl-yugen" href="https://github.com/Project-DeepSync/Yugen/releases/latest">Download APK</a>
+      <a class="btn line" href="https://github.com/Project-DeepSync/Yugen">Source code</a>
     </div>
     <p class="how" id="how-yugen">Open the downloaded file on your phone to install. If Android asks, allow installs from your browser.</p>
   </article>
@@ -75,15 +75,37 @@
 
 <div class="wrap">
   <section class="shots" id="screens">
-    <h2>Yugen on your phone</h2>
-    <p class="lede">Manga and webtoons, novels and anime in one app. Switch between them from the top bar.</p>
-    <div class="phones" tabindex="0" aria-label="Yugen screenshots, scroll sideways">
-      <figure><img src="img/yugen-manga.jpg" width="480" height="1019" loading="lazy" alt="Yugen's manga home screen with a trending banner and a synced library row"><figcaption>Manga and webtoons</figcaption></figure>
-      <figure><img src="img/yugen-streaming.jpg" width="480" height="1019" loading="lazy" alt="Yugen's anime home screen with a trending banner and episodes to continue"><figcaption>Anime</figcaption></figure>
-      <figure><img src="img/yugen-novel.jpg" width="480" height="1019" loading="lazy" alt="Yugen's novel home screen with a trending light novel banner"><figcaption>Novels</figcaption></figure>
-      <figure><img src="img/yugen-details.jpg" width="480" height="1019" loading="lazy" alt="A title page in Yugen with progress, description and a Continue button"><figcaption>Title pages</figcaption></figure>
-      <figure><img src="img/yugen-player.jpg" width="480" height="1019" loading="lazy" alt="Yugen's built-in video player with speed, subtitle and audio controls"><figcaption>Built-in player</figcaption></figure>
+    <h2>Yugen and Getsu on Android</h2>
+    <p class="lede">Yugen pairs rounded covers with a floating dock in glass or solid colour. Getsu uses sharp panels and a solid dock that sits against the bottom edge. Switch between them in Settings → Plugins → UI.</p>
+    <div class="interfaces"><figure class="interface" style="--round:24px;--tone:#aaaefe">
+      <div aria-hidden="true" class="mock">
+        <div class="mockhead"><b>Anime ⌄</b><b>⌕　◉　⚙</b></div>
+        <div class="feature"><small>SPOTLIGHT</small><strong>Yugen</strong></div>
+        <div class="mockhead"><strong>Trending</strong><small>See all</small></div>
+        <div class="tiles"><i></i><i></i><i></i></div>
+        <div class="mockdock float">⌂ Home　 ♡　 ◇　 ◷</div>
+      </div>
+      <figcaption>Yugen · Soft curves and a floating dock</figcaption>
+    </figure>
+<figure class="interface" style="--round:4px;--tone:#fc9785">
+      <div aria-hidden="true" class="mock">
+        <div class="mockhead"><b>Anime ⌄</b><b>⌕　◉　⚙</b></div>
+        <div class="feature"><small>SPOTLIGHT</small><strong>Getsu</strong></div>
+        <div class="mockhead"><strong>Trending</strong><small>See all</small></div>
+        <div class="tiles"><i></i><i></i><i></i></div>
+        <div class="mockdock ground">⌂ Home　 ♡　 ◇　 ◷</div>
+      </div>
+      <figcaption>Getsu · Sharp panels and a grounded dock</figcaption>
+    </figure></div>
+    <p class="note">Illustrative previews. Controls and plugin availability vary by version.</p>
+  </section>
+
+  <section class="band" id="plugins">
+    <div>
+      <h2>Android plugins</h2>
+      <p>Choose a complete interface or change just the dock icons or list animation. You can also import your own font in Yugen.</p>
     </div>
+    <a class="btn fill" style="--accent:var(--yugen)" href="android-plugins.html">Browse Android plugins</a>
   </section>
 
   <section class="shots" id="looks">
@@ -118,10 +140,10 @@
 
   <section class="band">
     <div>
-      <h2>Community plugins</h2>
+      <h2>ShinYomi desktop plugins</h2>
       <p>Themes, icons, fonts and startup screens made by other users. Make your own and submit it. Every plugin is reviewed before it is listed.</p>
     </div>
-    <a class="btn fill" href="plugins.html">Browse plugins</a>
+    <a class="btn fill" href="plugins.html">Browse desktop plugins</a>
   </section>
 
   <section class="sync" id="sync">
@@ -149,7 +171,7 @@
       <p>Ask questions, report bugs, share themes and follow what's next on Discord, or read and improve the code on GitHub.</p>
     </div>
     <div class="row">
-      <a class="btn line" href="https://discord.gg/sCVZdPuHf3">Discord</a>
+      <a class="btn line" href="https://discord.gg/S2FkryU2zN">Discord</a>
       <a class="btn line" href="https://github.com/Project-DeepSync">GitHub</a>
     </div>
   </section>
@@ -200,7 +222,7 @@ window.addEventListener("pointerup",function(){if(!down)return;down=false;el.cla
         apply(r);
       }).catch(function(){});
   }
-  pick("Arthurpendragon9876/Yugen",/\.apk$/i,document.getElementById("dl-yugen"));
+  pick("Project-DeepSync/Yugen",/\.apk$/i,document.getElementById("dl-yugen"));
   var ua=navigator.userAgent,os=/Windows/i.test(ua)?"win":/Mac/i.test(ua)&&!/iPhone|iPad/i.test(ua)?"mac":/Linux/i.test(ua)&&!/Android/i.test(ua)?"linux":"";
   var kinds={win:[/\.(exe|msi)$/i,"Windows"],mac:[/\.dmg$/i,"macOS"],linux:[/\.(appimage|deb|rpm)$|\.pkg\.tar\.zst$/i,"Linux"]};
   if(os)pick("Project-DeepSync/Shinyomi",kinds[os][0],document.getElementById("dl-shin"),kinds[os][1]);

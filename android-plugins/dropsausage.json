@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "community.dropsausage",
+  "name": "Dropsausage",
+  "shape": "ROUND",
+  "dock": "SOLID",
+  "grounded": false,
+  "radius": 22,
+  "scheme": "EXPRESSIVE",
+  "header": "SEARCH",
+  "navigation": [
+    "FAVORITES",
+    "FEED",
+    "HISTORY",
+    "EXPLORE"
+  ],
+  "icons": "MATERIAL",
+  "coverTitle": true,
+  "description": "Library first · expanded search · solid floating dock",
+  "navigationOption": {
+    "label": "DropHome",
+    "description": "Hide Home and put Favourites first",
+    "default": true
+  }
+}
