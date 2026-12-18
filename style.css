@@ -145,18 +145,13 @@ figcaption{color:var(--mute);font-size:.9rem;margin-top:.5rem}
 .art span{top:6%;bottom:auto;font-size:.85rem}
 @media(max-width:42rem){header.top{align-items:start;flex-direction:column;gap:.85rem}header.top nav{display:flex;flex-wrap:wrap;gap:.65rem}header.top nav a{margin:0}}
 
-.interfaces{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}
-.interface{margin:0;display:grid;justify-items:center}
-.mock{width:min(100%,21rem);padding:1rem 1rem 0;border:1px solid #ffffff36;border-radius:2rem;overflow:hidden;background:linear-gradient(150deg,color-mix(in srgb,var(--tone) 22%,#101016),#090910 60%)}
-.mockhead,.tiles{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-bottom:.9rem}
-.mockhead b,.mockdock{background:#ffffff17;border-radius:var(--round);padding:.35rem .9rem;font-size:.88rem}
-.feature,.tiles i{background:radial-gradient(ellipse at 72% 25%,var(--tone),transparent 35%),linear-gradient(150deg,#232038 30%,#795575 52%,#181826 69%);border-radius:var(--round)}
-.feature{display:grid;align-content:end;padding:1rem;height:13rem;margin-bottom:1.4rem}
-.feature small{letter-spacing:.22em;font-size:.7rem}
-.feature strong{font:700 2.4rem var(--serif)}
-.tiles i{height:8rem;flex:1}
-.tiles i:nth-child(2){filter:hue-rotate(75deg)}
-.tiles i:nth-child(3){filter:hue-rotate(185deg)}
-.mockdock{text-align:center;font-size:1.02rem;padding:.8rem}
-.ground{margin:2rem -1rem 0;background:#24212a;border-radius:0;border-top:2px solid var(--tone)}
-.float{margin:1rem 0;border:1px solid #ffffff30;background:linear-gradient(120deg,#9aa8ff50,#cee5ff20)}
+
+.screenswitch button{background:transparent;font:inherit;color:var(--paper);border:1px solid #ffffff44;border-radius:2rem;cursor:pointer;padding:.45rem 1rem}
+.screenswitch button[aria-pressed=true]{background:var(--yugen);color:var(--ink)}
+.shotgrid:not([hidden]){display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.15rem}
+.shotgrid figure{margin:0}
+.shotgrid .wide{grid-column:1/-1}
+.shotgrid img{width:100%;height:auto;display:block;border:1px solid #ffffff32;border-radius:1rem;cursor:zoom-in}
+.shotgrid a{display:block}
+@media(max-width:54rem){.shotgrid:not([hidden]){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:38rem){.shotgrid:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}}
