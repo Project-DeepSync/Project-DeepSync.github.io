@@ -16,10 +16,15 @@
   ],
   "icons": "MATERIAL",
   "coverTitle": true,
-  "description": "Library first · expanded search · solid floating dock",
+  "description": "Favourites first · centered search · joined shortcuts · tonal dock",
   "navigationOption": {
     "label": "DropHome",
     "description": "Hide Home and put Favourites first",
     "default": true
-  }
+  },
+  "coverRadius": 12,
+  "tonalDock": true,
+  "exploreLayout": "SEARCH",
+  "joinedActions": true,
+  "outlinedFilters": true
 }

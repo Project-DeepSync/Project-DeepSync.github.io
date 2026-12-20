@@ -34,7 +34,7 @@ The UI chooser reads installed manifests. Bundled defaults live in android/app/s
 - startup accepts NONE, MARK or LUNAR. NONE is the default for imported packs.
 - description provides up to 120 characters for the selection card.
 
-Dropsausage is an independent adaptation of the navigation and header from DropSauce 1.2.3. Older builds may ignore these fields. It does not include DropSauce's search overlay or quick filters.
+Dropsausage draws on [DropSauce](https://github.com/HuzaifaKhalid1311/DropSauce). Yugen 0.1.7 supports its centered search header, outlined filters, grouped Explore shortcuts, 12 dp cover corners and tonal dock. Older builds may ignore these options. Search results still use Yugen’s search screen.
 
 The Android community browser reads android-plugins/catalog.json. Each entry has a name, description, hex color and a plugin object. Keep the standalone file identical to that object. Only validated manifests can be installed, after confirmation. No executable code is downloaded.
 
