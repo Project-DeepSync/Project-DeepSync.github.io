@@ -1,0 +1,14 @@
+{
+  "format": "yugen.gif.v1",
+  "name": "GifSnap",
+  "endpoint": "https://gifsnap.com/api/v1/gifs/",
+  "search": "search",
+  "popular": "trending",
+  "query": "q",
+  "limit": "limit",
+  "results": "data",
+  "media": "url",
+  "title": "title",
+  "pagination": "pagination",
+  "next": "next_page"
+}
