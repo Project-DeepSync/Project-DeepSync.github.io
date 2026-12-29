@@ -25,6 +25,7 @@
   "coverRadius": 12,
   "tonalDock": true,
   "exploreLayout": "SEARCH",
+  "hideSourcesHeader": true,
   "joinedActions": true,
   "outlinedFilters": true
 }
